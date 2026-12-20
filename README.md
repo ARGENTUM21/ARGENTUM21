@@ -3,7 +3,7 @@
 Desenvolvedor Python focado em automação de processos, APIs e IA aplicada.
 
 Formado em Análise e Desenvolvimento de Sistemas (Estácio). Atualmente no
-bootcamp Bradesco — Agentes de IA do Zero a Prática (DIO).
+bootcamp Microsoft AI-103 — Azure AI (DIO), conclusão prevista em janeiro/2027.
 
 **Stack:** Python · pandas · SQL · APIs REST · Git · Linux
 
@@ -29,3 +29,7 @@ São 10 projetos com 227 testes automatizados no total. Projetos de estudo/portf
 que faço em trabalhos freelance.
 
 📍 Aracaju/SE · Aberto a projetos freelance e vagas remotas júnior.
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/gianlucas-santos-41867641) · gianlucasantos2106@gmail.com
+
+**Demo ao vivo:** [Automação de etiquetas](https://argentum21.github.io/demo-etiquetas/)
