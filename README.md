@@ -17,7 +17,7 @@ agentes de IA.
 | [automacao-planilhas-python](https://github.com/ARGENTUM21/automacao-planilhas-python) | Limpa CSV bagunçado (duplicados, `R$ 1.234,56`, datas mistas) e gera relatório Excel/CSV com resumo por categoria | 13 testes |
 | [consumo-api-rest-python](https://github.com/ARGENTUM21/consumo-api-rest-python) | Busca cotação USD/BRL em API pública com retry e tratamento de erros, salva histórico em CSV e SQLite | 18 testes |
 | [agente-ia-python](https://github.com/ARGENTUM21/agente-ia-python) | Agente simples com ferramentas (calculadora, conversor, resumo, texto) — estudo do bootcamp DIO, só biblioteca padrão | 17 testes |
-| [Jogo_da_forca.py](https://github.com/ARGENTUM21/Jogo_da_forca.py) | Jogo da forca no terminal: filmes, animais, profissões e frutas, acentos tratados, placar e jogar de novo | 15 testes |
+| [jogo-da-forca](https://github.com/ARGENTUM21/jogo-da-forca) | Jogo da forca no terminal: filmes, animais, profissões e frutas, acentos tratados, placar e jogar de novo | 15 testes |
 | [organizador-boletos-python](https://github.com/ARGENTUM21/organizador-boletos-python) | Lê boletos/faturas (CSV ou texto), extrai vencimento e valor, gera agenda de pagamentos com alertas | 27 testes |
 | [conciliador-extrato-python](https://github.com/ARGENTUM21/conciliador-extrato-python) | Cruza extrato bancário com planilha de controle e aponta divergências lançamento a lançamento | 32 testes |
 | [monitor-de-precos-python](https://github.com/ARGENTUM21/monitor-de-precos-python) | Cadastra produtos com preço-alvo, extrai preço de páginas, guarda histórico em SQLite e alerta queda | 33 testes |
